@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kanchan Varma, AI Developer</title>
+<meta name="claude:search" content="Portfolio of Kanchan Varma, an AI developer. It shows projects, skills, work experience, education and contact links on one page with a deep plum header.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--ink:#1d1630;--soft:#57506b;--line:#d9d8e6;--band:#3b1d6e;--on:#fff;--pop:#ffcf4a;--link:#5b2db0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#15111f;--ink:#efecf8;--soft:#b6afca;--line:#342d48;--band:#2c1656;--link:#c3a6ff}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#15111f;--ink:#efecf8;--soft:#b6afca;--line:#342d48;--band:#2c1656;--link:#c3a6ff}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.6 Figtree,system-ui,sans-serif}
+.w{max-width:58rem;margin:auto;padding:0 1.25rem}
+header{background:var(--band);color:var(--on);padding:4rem 0 3rem}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.8rem,10vw,5.5rem);font-weight:800}
+header p{max-width:38rem;margin-top:1rem}
+.role{font-size:1.4rem;color:var(--pop);font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:1.75rem}
+nav a{color:var(--on);font-weight:600}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid var(--pop);outline-offset:3px}
+section{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem;padding-top:3rem}
+h2{font-size:1.5rem}
+h3{font-size:1.2rem}
+article{border-top:2px solid var(--line);padding:1rem 0 1.5rem}
+.m{color:var(--soft);font-size:.95rem}
+footer{padding:3rem 0;font-size:1.2rem}
+html{scroll-behavior:smooth}
+button{font:600 .95rem Figtree,system-ui,sans-serif;padding:.4rem .9rem;border-radius:2rem;border:2px solid currentColor;background:none;color:inherit;cursor:pointer}
+button[aria-pressed="true"]{background:var(--pop);border-color:var(--pop);color:#1d1630}
+button:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+[hidden]{display:none!important}
+section{scroll-margin-top:1rem}
+.in{animation:in .6s ease both}
+@keyframes in{from{opacity:0;transform:translateY(1rem)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.in{animation:none}}
+@media(max-width:40rem){section{grid-template-columns:1fr;gap:.75rem}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>Kanchan Varma</h1>
+<p class="role">AI Developer in Mumbai</p>
+<p>Computer Engineering graduate (2025) building full-stack applications with Python, FastAPI, React.js, Node.js, REST APIs and databases.</p>
+<nav><a href="mailto:varmakanchan998@gmail.com">Email me</a><a href="https://linkedin.com/in/kanchan-varma-3b4515263" target="_blank" rel="noopener">LinkedIn</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><button id="theme" type="button">Switch theme</button></nav>
+</div></header>
+<main class="w">
+<section id="projects"><h2>Projects</h2><div><div class="filters"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="app" aria-pressed="false">Web apps</button><button type="button" data-f="research" aria-pressed="false">Research</button></div>
+<article data-t="app"><h3>Finance dashboard</h3><p class="m">Catnip Infotech, in progress</p><p>I’m building this product single-handedly: frontend screens, backend modules, and FastAPI APIs connected to the database.</p></article>
+<article data-t="app"><h3>Food delivery web app</h3><p class="m">React.js, Node.js, MongoDB, MySQL</p><p>A full-stack ordering app with user login, food filters, cart and payment features.</p></article>
+<article data-t="research"><h3>SYNCO, an intellectual robot</h3><p class="m">Research paper</p><p>Secured 2nd place at the 13th National Conference (NCRENB-2025).</p></article>
+</div></section>
+<section id="skills"><h2>Skills</h2><div>
+<article><h3>AI</h3><p>IBM watsonx, agentic AI, LLMs, RAG, sentiment analysis, AI-driven filtering, AI-assisted development with Claude</p></article>
+<article><h3>Languages and frameworks</h3><p>Python, Java, JavaScript, SQL, HTML, CSS, FastAPI, Spring Boot, React.js, Node.js, Bootstrap</p></article>
+<article><h3>Data, tools and automation</h3><p>PostgreSQL, MySQL, MongoDB, REST APIs, MVC, Git, GitHub, VS Code, penetration testing, IBM RPA, Robot Framework</p></article>
+</div></section>
+<section id="experience"><h2>Experience</h2><div>
+<article><h3>AI Developer, Catnip Infotech</h3><p class="m">Oct 2026 to present</p><p>Building a finance dashboard application.</p></article>
+<article><h3>Full Stack Developer, ExcelR</h3><p class="m">Aug 2025 to Jan 2026</p><p>Developed a full-stack food delivery web application.</p></article>
+<article><h3>Web Development Intern, ShadowFox</h3><p class="m">May to Jun 2024</p><p>Built and improved responsive web pages, debugging and optimising performance.</p></article>
+<article><h3>Cybersecurity Intern, Cyber Secured India</h3><p class="m">Dec 2023 to Feb 2024</p><p>Penetration tested DIVA, a deliberately vulnerable Android app, and contributed remediation recommendations.</p></article>
+</div></section>
+<section><h2>Education and awards</h2><div>
+<article><h3>B.E. in Computer Engineering</h3><p class="m">University of Mumbai, 2021 to 2025</p></article>
+<article><h3>Certifications</h3><p>4 NSE Academy certifications (NCFM V1, V2, SQL, Java), ExcelR Full Stack Developer, HackerRank Software Developer Intern, Google Arcade Program labs</p></article>
+</div></section>
+<section><h2>Beyond code</h2><div>
+<article><h3>Art By Kechu</h3><p class="m">@art.by.kechu10, since Apr 2021</p><p>I plan, film, edit and publish original art and craft videos.</p></article>
+</div></section>
+</main>
+<footer class="w">Get in touch at <a href="mailto:varmakanchan998@gmail.com">varmakanchan998@gmail.com</a></footer>
+<script>
+const r=document.documentElement;
+document.getElementById('theme').onclick=()=>{const d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark'};
+const bs=document.querySelectorAll('[data-f]');
+bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('[data-t]').forEach(a=>a.hidden=b.dataset.f!=='all'&&a.dataset.t!==b.dataset.f)});
+if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}));document.querySelectorAll('section').forEach(s=>o.observe(s))}
+</script>
+</body>
+</html>
